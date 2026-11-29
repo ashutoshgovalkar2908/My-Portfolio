@@ -9,6 +9,7 @@ body {
   }
   
   .game-container {
+    width: 40%;
     background-color: white;
     padding: 30px;
     border-radius: 10px;
@@ -37,6 +38,9 @@ body {
   }
   
   .results {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: flex-start;
     margin-top: 20px;
   }
   
