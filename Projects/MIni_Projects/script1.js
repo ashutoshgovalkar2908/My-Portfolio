@@ -9,10 +9,13 @@ let computerScore = 0;
 let gameCounter = 5;
 let playerScores = document.getElementById("playerScore");
 let computerScores = document.getElementById("computerScore");
+let restartBtn = document.getElementById("restart");
 
 
 userChoice = Array.from(userChoice).forEach(function(button){
     button.addEventListener("click", function(e){
+
+        gameCounter--;
         
         if(gameCounter<=0){
             if(playerScore === computerScore){
@@ -23,6 +26,7 @@ userChoice = Array.from(userChoice).forEach(function(button){
                 result.textContent = "Winner is computer";
             }
             alert("End Game");
+            restartBtn.hidden = false;
             return;
         }
 
@@ -46,8 +50,18 @@ userChoice = Array.from(userChoice).forEach(function(button){
             computerScores.textContent = computerScore;
         }
         
-        gameCounter--;
-
     });
+});
+
+restartBtn.addEventListener("click", function(){
+    playerScore = 0;
+    computerScore = 0;
+    gameCounter = 5;
+    playerScores.textContent = playerScore;
+    computerScores.textContent = computerScore;
+    yourChoice.textContent = "";
+    cpuChoice.textContent = "";
+    result.textContent = "";
+    restartBtn.hidden = true;
 });
 
