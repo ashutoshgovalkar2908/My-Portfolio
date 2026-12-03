@@ -31,10 +31,24 @@ body {
     color: white;
     cursor: pointer;
     font-size: 16px;
+    transition: all 0.3s ease;
+  }
+
+  #restartBtn button {
+    background-color: #f56f57;
   }
   
   .buttons button:hover {
     background-color: #0056b3;
+  }
+
+  #restartBtn button:hover {
+    background-color: #c82333;
+  }
+
+  #restartBtn button:hover,
+  .buttons button:hover {
+    transform: scale(1.05);
   }
   
   .results {
@@ -53,6 +67,7 @@ body {
     font-size: 20px;
     font-weight: bold;
     color: #28a745;
+    margin: 10px 0px;
   }
   
   #result.lose {
